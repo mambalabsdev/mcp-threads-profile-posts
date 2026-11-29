@@ -214,7 +214,7 @@ server.registerTool(
       "Read public Threads profiles the way a logged out visitor sees them. Returns one row per profile with username, name, verified mark, follower count, bio, bio links, and profile photo, plus one row per post the profile page shows (the newest threads and the author's continuation posts) with text, date, likes, replies, reposts, quotes, and media links.",
     annotations: {
       title: "Get Threads profiles and posts",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
