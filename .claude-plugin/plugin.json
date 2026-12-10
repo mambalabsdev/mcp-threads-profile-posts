@@ -1,0 +1,50 @@
+{
+  "name": "mamba-threads-profile-posts",
+  "displayName": "Threads Profile and Posts",
+  "version": "1.0.3",
+  "description": "MCP server for Threads Profile and Posts: public Threads profiles with follower counts and their newest posts.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/threads-profile-posts",
+  "repository": "https://github.com/mambalabsdev/mcp-threads-profile-posts",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "threads",
+    "threads-profile",
+    "meta-threads",
+    "followers",
+    "social-media",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/threads-profile-posts",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-threads-profile-posts/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-threads-profile-posts": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-threads-profile-posts@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
