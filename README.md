@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Threads Profile and Posts actor on Apify. Public Threads profiles and newest posts as rows.
 
+![Threads Profile and Posts output sample](docs/screenshots/threads-profile-posts.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
