@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Threads profiles and posts",
     description:
-      "Read public Threads profiles the way a logged out visitor sees them. Returns one row per profile with username, name, verified mark, follower count, bio, bio links, and profile photo, plus one row per post the profile page shows (the newest threads and the author's continuation posts) with text, date, likes, replies, reposts, quotes, and media links.",
+      "Read public Threads profiles the way a logged out visitor sees them. Returns one row per profile with username, name, verified mark, follower count, bio, bio links, and profile photo, plus one row per post the profile page shows (the newest threads and the author's continuation posts) with text, date, likes, replies, reposts, quotes, and media links. Post rows carry engagement_rate_pct (likes, replies, reposts, and quotes per follower) and engagement_total; profile rows carry profile_median_likes and profile_median_engagement_rate_pct.",
     annotations: {
       title: "Get Threads profiles and posts",
       readOnlyHint: false,

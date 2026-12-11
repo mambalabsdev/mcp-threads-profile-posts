@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Threads Profile and Posts actor on Apify. Publi
 
 ## What it does
 
-Takes Threads usernames or profile links and returns one row per profile with follower count, bio, bio links, and verified mark, plus one row per post the logged out profile page shows, with text, date, likes, replies, reposts, quotes, and media links.
+Takes Threads usernames or profile links and returns one row per profile with follower count, bio, bio links, and verified mark, plus one row per post the logged out profile page shows, with text, date, likes, replies, reposts, quotes, and media links. Post rows carry engagement_rate_pct (likes, replies, reposts, and quotes per follower) and engagement_total; profile rows carry profile_median_likes and profile_median_engagement_rate_pct.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
