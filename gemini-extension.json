@@ -1,6 +1,6 @@
 {
   "name": "mcp-threads-profile-posts",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Threads Profile and Posts: public Threads profiles with follower counts and their newest posts.",
   "mcpServers": {
     "mcp-threads-profile-posts": {

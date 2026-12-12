@@ -1,7 +1,7 @@
 {
   "name": "mamba-threads-profile-posts",
   "displayName": "Threads Profile and Posts",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Threads Profile and Posts: public Threads profiles with follower counts and their newest posts.",
   "author": {
     "name": "Mamba Labs",
@@ -40,7 +40,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-threads-profile-posts@1.0.3"
+        "@mambalabsdev/mcp-threads-profile-posts@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
